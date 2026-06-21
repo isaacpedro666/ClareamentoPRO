@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="theme-color" content="#c9446e">
+<title>Segredo do Clareamento Íntimo Natural</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --rose: #c9446e; --rose-d: #a83359; --rose-l: #f7d6e3;
+    --cream: #fdf6f0; --dark: #1a0d12; --mid: #5a3444; --soft: #8a6070;
+    --green: #25d366; --green-d: #1aa851; --gold: #d4a544; --white: #ffffff;
+    --r: 14px; --r-sm: 8px;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--dark); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+
+  .urgency-bar { background: var(--rose); color: #fff; text-align: center; padding: 10px 16px; font-size: 13px; font-weight: 600; letter-spacing: .3px; position: sticky; top: 0; z-index: 100; }
+  .urgency-bar span { color: #ffe0eb; }
+  #top-timer { font-weight: 800; font-size: 15px; color: #fff; }
+
+  .hero { background: linear-gradient(160deg, #2a0a18 0%, #4a1530 60%, #7a2448 100%); padding: 48px 20px 56px; text-align: center; position: relative; overflow: hidden; }
+  .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(201,68,110,.35) 0%, transparent 70%); pointer-events: none; }
+  .hero-eyebrow { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15); border-radius: 100px; padding: 6px 14px; font-size: 12px; font-weight: 600; color: #f7d6e3; letter-spacing: .5px; text-transform: uppercase; margin-bottom: 24px; }
+  .hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(28px, 8vw, 46px); color: #fff; line-height: 1.15; margin-bottom: 18px; max-width: 600px; margin-left: auto; margin-right: auto; }
+  .hero h1 em { font-style: italic; color: #f7a8c4; }
+  .hero-sub { font-size: clamp(15px, 4vw, 18px); color: #e0b8ca; max-width: 500px; margin: 0 auto 32px; line-height: 1.65; }
+  .hero-sub strong { color: #fff; }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 32px; }
+  .badge { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); border-radius: 100px; padding: 5px 13px; font-size: 12px; color: #f0c8d8; font-weight: 500; }
+  .price-block { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); border-radius: var(--r); padding: 20px; max-width: 320px; margin: 0 auto 24px; }
+  .price-original { font-size: 14px; color: #c090a8; text-decoration: line-through; margin-bottom: 4px; }
+  .price-label { font-size: 12px; color: #c090a8; margin-bottom: 2px; }
+  .price-main { font-size: 42px; font-weight: 900; color: #fff; line-height: 1; margin-bottom: 6px; }
+  .price-main span { font-size: 20px; font-weight: 600; vertical-align: super; line-height: 0; }
+  .price-saving { display: inline-block; background: var(--gold); color: #1a0d12; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 100px; }
+
+  .btn-main { display: block; width: 100%; max-width: 420px; margin: 0 auto; background: linear-gradient(135deg, #25d366 0%, #1aa851 100%); color: #fff; font-family: 'Inter', sans-serif; font-size: 17px; font-weight: 800; text-align: center; text-decoration: none; border: none; border-radius: var(--r); padding: 18px 24px; cursor: pointer; box-shadow: 0 8px 32px rgba(37,211,102,.35); transition: transform .15s, box-shadow .15s; letter-spacing: .2px; line-height: 1.3; }
+  .btn-main:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(37,211,102,.45); }
+  .btn-sub { text-align: center; font-size: 12px; color: #c090a8; margin-top: 10px; }
+
+  .section { padding: 56px 20px; }
+  .section-inner { max-width: 680px; margin: 0 auto; }
+  .section-tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--rose); margin-bottom: 10px; }
+  .section h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(22px, 6vw, 34px); color: var(--dark); line-height: 1.2; margin-bottom: 20px; }
+  .section h2 em { font-style: italic; color: var(--rose); }
+
+  .pain-section { background: #fff; }
+  .pain-intro { font-size: 17px; color: var(--mid); margin-bottom: 28px; line-height: 1.7; }
+  .pain-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+  .pain-list li { display: flex; align-items: flex-start; gap: 12px; padding: 16px; background: #fdf0f4; border-left: 3px solid var(--rose); border-radius: 0 var(--r-sm) var(--r-sm) 0; font-size: 15px; color: var(--mid); line-height: 1.5; }
+  .pain-list li .icon { font-size: 20px; flex-shrink: 0; margin-top: 1px; }
+  .pain-cta { margin-top: 28px; text-align: center; font-size: 18px; font-weight: 700; color: var(--dark); line-height: 1.45; }
+
+  .mechanism-section { background: var(--cream); }
+  .mechanism-box { background: linear-gradient(135deg, #2a0a18 0%, #4a1530 100%); border-radius: var(--r); padding: 28px 24px; color: #fff; margin-bottom: 24px; }
+  .mechanism-box h3 { font-size: 18px; font-weight: 700; color: #f7a8c4; margin-bottom: 12px; }
+  .mechanism-box p { font-size: 15px; color: #e0b8ca; line-height: 1.7; }
+  .mechanism-box p strong { color: #fff; }
+  .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
+  .compare-card { border-radius: var(--r-sm); padding: 18px 16px; }
+  .compare-card.bad { background: #fff0f0; border: 1px solid #ffcdd5; }
+  .compare-card.good { background: #f0fff5; border: 1px solid #b8f0cc; }
+  .compare-card .label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .8px; margin-bottom: 10px; }
+  .compare-card.bad .label { color: #c0392b; }
+  .compare-card.good .label { color: #1a8a3a; }
+  .compare-card ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+  .compare-card ul li { font-size: 13px; color: var(--mid); line-height: 1.4; display: flex; gap: 6px; }
+
+  .testimonials-section { background: #fff; }
+  .testi-grid { display: flex; flex-direction: column; gap: 16px; margin-top: 8px; }
+  .testi-card { background: var(--cream); border: 1px solid #ebd8e0; border-radius: var(--r); padding: 20px; position: relative; }
+  .testi-card::before { content: '"'; position: absolute; top: 14px; right: 18px; font-family: 'Playfair Display', Georgia, serif; font-size: 60px; color: var(--rose-l); line-height: 1; }
+  .testi-stars { color: #f5a623; font-size: 14px; margin-bottom: 10px; }
+  .testi-text { font-size: 14px; color: var(--mid); line-height: 1.65; margin-bottom: 14px; font-style: italic; }
+  .testi-author { display: flex; align-items: center; gap: 10px; }
+  .testi-avatar { width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg, var(--rose) 0%, #a83359 100%); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; color: #fff; flex-shrink: 0; }
+  .testi-name { font-weight: 700; font-size: 14px; color: var(--dark); }
+  .testi-city { font-size: 12px; color: var(--soft); }
+  .testi-verified { font-size: 11px; color: #1a8a3a; font-weight: 600; margin-top: 2px; }
+
+  .inside-section { background: var(--cream); }
+  .inside-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
+  .inside-card { background: #fff; border: 1px solid #ebd8e0; border-radius: var(--r-sm); padding: 18px 14px; text-align: center; }
+  .inside-card .icon { font-size: 28px; margin-bottom: 10px; display: block; }
+  .inside-card h4 { font-size: 13px; font-weight: 700; color: var(--dark); margin-bottom: 6px; line-height: 1.3; }
+  .inside-card p { font-size: 12px; color: var(--soft); line-height: 1.5; }
+
+  .bonus-section { background: linear-gradient(160deg, #2a0a18 0%, #4a1530 100%); color: #fff; }
+  .bonus-section .section-tag { color: var(--gold); }
+  .bonus-section h2 { color: #fff; }
+  .bonus-section h2 em { color: #f7a8c4; }
+  .bonus-list { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+  .bonus-item { display: flex; align-items: flex-start; gap: 14px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); border-radius: var(--r-sm); padding: 18px; }
+  .bonus-num { width: 36px; height: 36px; border-radius: 50%; background: var(--gold); color: #1a0d12; font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .bonus-item h4 { font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+  .bonus-item p { font-size: 13px; color: #c8a0b8; line-height: 1.5; }
+  .bonus-value { margin-top: 6px; font-size: 11px; font-weight: 700; color: var(--gold); letter-spacing: .5px; }
+
+  .price-section { background: #fff; }
+  .price-table { background: var(--cream); border: 1px solid #ebd8e0; border-radius: var(--r); overflow: hidden; margin-bottom: 24px; }
+  .price-row { display: flex; justify-content: space-between; align-items: center; padding: 13px 18px; border-bottom: 1px solid #ebd8e0; font-size: 14px; color: var(--mid); }
+  .price-row:last-child { border-bottom: none; }
+  .price-row .item-name { font-weight: 500; }
+  .price-row .item-price { font-weight: 600; color: var(--soft); text-decoration: line-through; font-size: 13px; }
+  .price-row.total-row { background: #fdf0f4; flex-direction: column; gap: 4px; text-align: center; }
+  .price-row.total-row .label { font-size: 12px; color: var(--soft); }
+  .price-row.total-row .value { font-size: 40px; font-weight: 900; color: var(--rose); line-height: 1; }
+  .price-row.total-row .saving { font-size: 13px; color: #1a8a3a; font-weight: 700; }
+
+  .guarantee-section { background: var(--cream); }
+  .guarantee-box { background: #fff; border: 2px solid var(--rose-l); border-radius: var(--r); padding: 28px 24px; text-align: center; }
+  .guarantee-icon { font-size: 56px; margin-bottom: 16px; display: block; }
+  .guarantee-box h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; color: var(--dark); margin-bottom: 12px; }
+  .guarantee-box p { font-size: 15px; color: var(--mid); line-height: 1.7; }
+
+  .faq-section { background: #fff; }
+  .faq-list { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+  .faq-item { background: var(--cream); border: 1px solid #ebd8e0; border-radius: var(--r-sm); overflow: hidden; }
+  .faq-q { width: 100%; background: none; border: none; text-align: left; padding: 16px 18px; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 600; color: var(--dark); cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .faq-q .arrow { color: var(--rose); font-size: 18px; transition: transform .25s; flex-shrink: 0; }
+  .faq-item.open .faq-q .arrow { transform: rotate(45deg); }
+  .faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease, padding .3s ease; font-size: 14px; color: var(--mid); line-height: 1.7; padding: 0 18px; }
+  .faq-item.open .faq-a { max-height: 300px; padding: 0 18px 16px; }
+
+  .final-section { background: linear-gradient(160deg, #2a0a18 0%, #4a1530 100%); padding: 56px 20px; text-align: center; }
+  .final-section h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(24px, 7vw, 38px); color: #fff; line-height: 1.2; margin-bottom: 12px; }
+  .final-section h2 em { font-style: italic; color: #f7a8c4; }
+  .final-section p { font-size: 16px; color: #c8a0b8; margin-bottom: 32px; line-height: 1.65; max-width: 480px; margin-left: auto; margin-right: auto; }
+  .final-price-row { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 24px; }
+  .final-old { font-size: 16px; color: #c090a8; text-decoration: line-through; }
+  .final-new { font-size: 44px; font-weight: 900; color: #fff; line-height: 1; }
+  .trust-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+  .trust-badge { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #c8a0b8; font-weight: 500; }
+
+  .sticky-cta { position: fixed; bottom: 0; left: 0; right: 0; z-index: 200; background: linear-gradient(135deg, #1a9e50 0%, #138a3e 100%); padding: 14px 20px; box-shadow: 0 -4px 24px rgba(0,0,0,.25); display: none; align-items: center; justify-content: space-between; gap: 12px; }
+  .sticky-cta.visible { display: flex; }
+  .sticky-info { color: #fff; }
+  .sticky-info .s-price { font-size: 20px; font-weight: 900; }
+  .sticky-info .s-label { font-size: 11px; opacity: .8; }
+  .sticky-cta a { background: #fff; color: #138a3e; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 800; text-decoration: none; padding: 11px 20px; border-radius: var(--r-sm); white-space: nowrap; flex-shrink: 0; }
+
+  .timer-wrap { margin: 20px 0; }
+  .timer-label { font-size: 12px; color: var(--soft); margin-bottom: 8px; text-transform: uppercase; letter-spacing: .8px; font-weight: 600; }
+  .timer-display { display: flex; justify-content: center; gap: 8px; }
+  .timer-block { background: var(--dark); color: #fff; border-radius: var(--r-sm); padding: 10px 14px; text-align: center; min-width: 56px; }
+  .timer-num { font-size: 26px; font-weight: 900; line-height: 1; display: block; }
+  .timer-unit { font-size: 10px; color: #c090a8; letter-spacing: .5px; margin-top: 3px; display: block; }
+  .timer-sep { font-size: 22px; font-weight: 700; color: var(--rose); align-self: center; padding-bottom: 6px; }
+
+  @media (max-width: 400px) {
+    .compare-grid { grid-template-columns: 1fr; }
+    .inside-grid { grid-template-columns: 1fr; }
+  }
+  hr.divider { border: none; border-top: 1px solid #ebd8e0; margin: 0; }
+</style>
+</head>
+<body>
+
+<div class="urgency-bar">
+  🔥 OFERTA ESPECIAL — Termina em <span id="top-timer">--:--:--</span> &nbsp;|&nbsp; Preço volta a 9.900 Kz
+</div>
+
+<section class="hero">
+  <div class="hero-eyebrow">✨ Método 100% Natural • Só Ingredientes de Mercado</div>
+  <h1>Mulheres Angolanas Estão<br>a Recuperar a <em>Confiança<br>que Perderam</em> na Intimidade</h1>
+  <p class="hero-sub">Um guia passo a passo com ingredientes que encontras em qualquer mercado.<br><strong>Sem químicas. Sem deslocações. Sem vergonha.</strong></p>
+  <div class="badge-row">
+    <span class="badge">📍 Luanda · Benguela · Huambo · Lubango</span>
+    <span class="badge">⭐ +400 mulheres já têm acesso</span>
+    <span class="badge">📱 Lês no telemóvel</span>
+  </div>
+  <div class="price-block">
+    <div class="price-original">Preço normal: 9.900 Kz</div>
+    <div class="price-label">Hoje pagas apenas</div>
+    <div class="price-main"><span>Kz </span>5.500</div>
+    <div class="price-saving">Poupa 4.400 Kz hoje ✓</div>
+  </div>
+  <a href="https://mentora.ao/produto/521773bf-ede9-4f1e-a842-de130d874a08" class="btn-main">💚 QUERO RECUPERAR MINHA CONFIANÇA AGORA</a>
+  <p class="btn-sub">🔒 Pagamento seguro · Acesso imediato pelo WhatsApp</p>
+</section>
+
+<section class="section pain-section">
+  <div class="section-inner">
+    <span class="section-tag">Reconheces-te?</span>
+    <h2>Já te Sentiste Assim Alguma Vez?</h2>
+    <p class="pain-intro">Não és a única. Milhares de mulheres angolanas convivem com este desconforto em silêncio — porque nunca ninguém falou abertamente sobre isso.</p>
+    <ul class="pain-list">
+      <li><span class="icon">😔</span><span>Sentes vergonha da aparência da zona íntima e evitas situações que antes eras capaz de enfrentar sem pensar</span></li>
+      <li><span class="icon">💔</span><span>A tua autoestima caiu e isso começa a afectar a forma como te relacionas com o teu parceiro</span></li>
+      <li><span class="icon">🔍</span><span>Já pesquisaste no Google mas encontraste informações soltas, contraditórias e sem nenhum passo a passo claro</span></li>
+      <li><span class="icon">💰</span><span>Consideraste ir a uma clínica estética mas os preços são completamente inacessíveis para o dia a dia angolano</span></li>
+      <li><span class="icon">🌿</span><span>Preferes uma solução natural — sem químicas agressivas que possam fazer mal à zona mais sensível do teu corpo</span></li>
+    </ul>
+    <p class="pain-cta">Se respondeste sim a qualquer uma destas — este guia foi criado exactamente para ti. 👇</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section class="section mechanism-section">
+  <div class="section-inner">
+    <span class="section-tag">Porque Funciona</span>
+    <h2>O Segredo que a <em>Indústria Cosmética</em> Não Quer que Saibas</h2>
+    <div class="mechanism-box">
+      <h3>🌿 O que acontece na pele da zona íntima</h3>
+      <p>O escurecimento da zona íntima não é um problema de higiene — é um processo natural causado por <strong>fricção, hormonas e o uso de produtos inadequados</strong>. A boa notícia: a pele tem capacidade de regeneração. Com os ingredientes certos, aplicados da forma certa, é possível apoiar esse processo de forma natural e gradual.</p>
+    </div>
+    <div class="compare-grid">
+      <div class="compare-card bad">
+        <div class="label">❌ Sem o guia</div>
+        <ul>
+          <li>❌ Pesquisas aleatórias no Google</li>
+          <li>❌ Informações contraditórias</li>
+          <li>❌ Sem rotina definida</li>
+          <li>❌ Produtos caros e inacessíveis</li>
+          <li>❌ Sem resultado real</li>
+        </ul>
+      </div>
+      <div class="compare-card good">
+        <div class="label">✅ Com o guia</div>
+        <ul>
+          <li>✅ Passo a passo organizado</li>
+          <li>✅ Ingredientes de mercado local</li>
+          <li>✅ Rotina diária simples</li>
+          <li>✅ Natural e sem químicas</li>
+          <li>✅ Feito para a mulher angolana</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section class="section testimonials-section">
+  <div class="section-inner">
+    <span class="section-tag">Prova Real</span>
+    <h2>O Que as <em>Clientes</em> Estão a Dizer</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Já tinha tentado tanta coisa que não funcionou. Com este guia percebi que estava a usar os ingredientes errados e da forma errada. Em menos de três semanas notei diferença. Recomendo de olhos fechados a qualquer mulher angolana."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div>
+            <div class="testi-name">Anabela M.</div>
+            <div class="testi-city">Luanda · Comprou há 3 semanas</div>
+            <div class="testi-verified">✔ Compra verificada</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Nunca pensei que com ingredientes tão simples e baratos conseguia fazer tanta diferença. O guia é muito fácil de seguir e os ingredientes encontro no mercado mesmo aqui em Benguela. Já mandei para duas amigas."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">F</div>
+          <div>
+            <div class="testi-name">Filomena C.</div>
+            <div class="testi-city">Benguela · Comprou há 5 semanas</div>
+            <div class="testi-verified">✔ Compra verificada</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Recebi pelo WhatsApp em menos de 5 minutos depois do pagamento. O conteúdo é muito completo, a rotina é simples e os resultados começaram a aparecer. Já me sinto muito mais confiante e isso mudou tudo na minha relação."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">S</div>
+          <div>
+            <div class="testi-name">Sandra T.</div>
+            <div class="testi-city">Huambo · Comprou há 2 semanas</div>
+            <div class="testi-verified">✔ Compra verificada</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section class="section inside-section">
+  <div class="section-inner">
+    <span class="section-tag">O Que Vais Receber</span>
+    <h2>Tudo Organizado <em>Num Só Guia</em></h2>
+    <div class="inside-grid">
+      <div class="inside-card"><span class="icon">🌿</span><h4>Ingredientes 100% Naturais</h4><p>Lista completa dos ingredientes que realmente funcionam — sem químicas agressivas</p></div>
+      <div class="inside-card"><span class="icon">🛒</span><h4>Disponíveis em Angola</h4><p>Tudo o que precisas está nos mercados e lojas de Luanda e outras províncias</p></div>
+      <div class="inside-card"><span class="icon">📋</span><h4>Rotina Diária Simples</h4><p>Passo a passo organizado que qualquer mulher consegue seguir desde o primeiro dia</p></div>
+      <div class="inside-card"><span class="icon">🛡️</span><h4>Cuidados Preventivos</h4><p>O que evitar para não piorar e como manter os resultados a longo prazo</p></div>
+      <div class="inside-card"><span class="icon">📱</span><h4>Lês no Telemóvel</h4><p>Funciona em qualquer Android ou iPhone, sem instalar nada — acesso imediato</p></div>
+      <div class="inside-card"><span class="icon">💪</span><h4>Mais Confiança Feminina</h4><p>O resultado que realmente importa: sentires-te bem contigo mesma outra vez</p></div>
+    </div>
+    <div style="margin-top:32px; text-align:center;">
+      <a href="https://mentora.ao/produto/521773bf-ede9-4f1e-a842-de130d874a08" class="btn-main">💚 SIM, QUERO ESTE MÉTODO AGORA</a>
+      <p class="btn-sub" style="color:var(--soft);">Acesso imediato pelo WhatsApp após pagamento</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section class="section bonus-section">
+  <div class="section-inner">
+    <span class="section-tag">🎁 Bónus Exclusivos</span>
+    <h2>Recebes <em>Tudo Isto</em> Hoje — Gratuitamente</h2>
+    <div class="bonus-list">
+      <div class="bonus-item">
+        <div class="bonus-num">1</div>
+        <div>
+          <h4>🌸 Guia de Cuidados Femininos Diários</h4>
+          <p>Rotina completa de higiene íntima para além do clareamento — os hábitos que protegem o equilíbrio da flora e previnem desconfortos comuns.</p>
+          <div class="bonus-value">Valor: 1.500 Kz — GRÁTIS hoje</div>
+        </div>
+      </div>
+      <div class="bonus-item">
+        <div class="bonus-num">2</div>
+        <div>
+          <h4>🧴 Protocolo de Higiene Íntima Natural</h4>
+          <p>Os produtos que deves evitar (e os substitutos naturais que protegem a tua pele) — um guia rápido para as tuas compras do dia a dia.</p>
+          <div class="bonus-value">Valor: 1.500 Kz — GRÁTIS hoje</div>
+        </div>
+      </div>
+      <div class="bonus-item">
+        <div class="bonus-num">3</div>
+        <div>
+          <h4>🌿 Lista de Ingredientes com Fontes em Angola</h4>
+          <p>Exactamente onde encontrar cada ingrediente em Angola — com alternativas para quem está fora de Luanda.</p>
+          <div class="bonus-value">Valor: 1.000 Kz — GRÁTIS hoje</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section price-section">
+  <div class="section-inner">
+    <span class="section-tag">Oferta de Hoje</span>
+    <h2>Tudo Isto por <em>Apenas 5.500 Kz</em></h2>
+    <div class="price-table">
+      <div class="price-row"><span class="item-name">📘 Segredo do Clareamento Íntimo Natural</span><span class="item-price">9.900 Kz</span></div>
+      <div class="price-row"><span class="item-name">🌸 Guia de Cuidados Femininos</span><span class="item-price">1.500 Kz</span></div>
+      <div class="price-row"><span class="item-name">🧴 Protocolo de Higiene Natural</span><span class="item-price">1.500 Kz</span></div>
+      <div class="price-row"><span class="item-name">🌿 Lista de Ingredientes em Angola</span><span class="item-price">1.000 Kz</span></div>
+      <div class="price-row total-row">
+        <span class="label">Valor total: <s>13.900 Kz</s> — Hoje pagas apenas</span>
+        <span class="value">Kz 5.500</span>
+        <span class="saving">✅ Poupa 8.400 Kz nesta oferta</span>
+      </div>
+    </div>
+    <div class="timer-wrap" style="text-align:center;">
+      <div class="timer-label">⚠️ Esta oferta termina em</div>
+      <div class="timer-display">
+        <div class="timer-block"><span class="timer-num" id="t-h">00</span><span class="timer-unit">HORAS</span></div>
+        <div class="timer-sep">:</div>
+        <div class="timer-block"><span class="timer-num" id="t-m">00</span><span class="timer-unit">MIN</span></div>
+        <div class="timer-sep">:</div>
+        <div class="timer-block"><span class="timer-num" id="t-s">00</span><span class="timer-unit">SEG</span></div>
+      </div>
+    </div>
+    <a href="https://mentora.ao/produto/521773bf-ede9-4f1e-a842-de130d874a08" class="btn-main" style="margin-top:24px;">💚 QUERO GARANTIR O MEU ACESSO AGORA</a>
+    <p class="btn-sub" style="color:var(--soft); margin-top:10px;">🔒 Pagamento seguro · 📱 Acesso imediato pelo WhatsApp</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section class="section guarantee-section">
+  <div class="section-inner">
+    <div class="guarantee-box">
+      <span class="guarantee-icon">🛡️</span>
+      <h3>Garantia de Satisfação — 7 Dias</h3>
+      <p>Compra com total confiança. Se acederes ao guia e achares que o conteúdo não vale o que pagaste — por qualquer razão — <strong>entra em contacto connosco dentro de 7 dias</strong> e tratamos do assunto imediatamente. Queremos que te sintas bem com a decisão que tomaste.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section class="section faq-section">
+  <div class="section-inner">
+    <span class="section-tag">Dúvidas</span>
+    <h2>Perguntas <em>Frequentes</em></h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">É um produto físico? <span class="arrow">+</span></button>
+        <div class="faq-a">Não. É um guia 100% digital. Recebes o acesso imediatamente pelo WhatsApp, sem precisar de esperar por nenhuma entrega.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Como é que recebo após o pagamento? <span class="arrow">+</span></button>
+        <div class="faq-a">Após a confirmação do pagamento, recebes o link de acesso directamente no WhatsApp. O processo é rápido — na maioria dos casos em menos de 5 minutos.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Funciona no meu telemóvel? <span class="arrow">+</span></button>
+        <div class="faq-a">Sim! O guia foi criado especificamente para ser lido no telemóvel. Funciona em qualquer Android ou iPhone, sem instalar nenhuma aplicação.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Os ingredientes são fáceis de encontrar em Angola? <span class="arrow">+</span></button>
+        <div class="faq-a">Sim. Todos os ingredientes foram escolhidos especificamente por serem acessíveis e fáceis de encontrar em mercados e lojas em Angola — incluindo fora de Luanda.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Preciso de ter alguma experiência? <span class="arrow">+</span></button>
+        <div class="faq-a">Não. O guia tem um passo a passo pensado para ser seguido por qualquer mulher, mesmo que nunca tenha feito nenhum cuidado específico antes.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">A minha compra é discreta? <span class="arrow">+</span></button>
+        <div class="faq-a">Completamente. O acesso é enviado pelo WhatsApp de forma privada. Nenhuma caixa física, nenhuma entrega — só tu e o teu telemóvel.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-section">
+  <div style="max-width:580px; margin:0 auto;">
+    <h2>Tens Dois Caminhos <em>à Tua Frente</em></h2>
+    <p>Podes continuar a procurar informações soltas na internet, sem rotina e sem resultado. Ou podes começar <strong style="color:#fff;">hoje mesmo</strong> — com um método organizado, natural, e feito para a mulher angolana.</p>
+    <div class="final-price-row">
+      <span class="final-old">9.900 Kz</span>
+      <span class="final-new">Kz 5.500</span>
+    </div>
+    <a href="https://mentora.ao/produto/521773bf-ede9-4f1e-a842-de130d874a08" class="btn-main">💚 QUERO COMEÇAR HOJE — 5.500 Kz</a>
+    <div class="trust-row">
+      <span class="trust-badge">🛡️ Garantia 7 dias</span>
+      <span class="trust-badge">📱 Acesso imediato pelo WhatsApp</span>
+      <span class="trust-badge">🔒 Pagamento seguro</span>
+      <span class="trust-badge">🌿 100% Natural</span>
+    </div>
+  </div>
+</section>
+
+<div class="sticky-cta" id="sticky">
+  <div class="sticky-info">
+    <div class="s-price">5.500 Kz</div>
+    <div class="s-label">Oferta termina em breve</div>
+  </div>
+  <a href="https://mentora.ao/produto/521773bf-ede9-4f1e-a842-de130d874a08">QUERO AGORA →</a>
+</div>
+
+<script>
+(function(){
+  var KEY = 'clar_deadline';
+  var stored = sessionStorage.getItem(KEY);
+  var deadline;
+  if(stored){ deadline = parseInt(stored, 10); }
+  else { deadline = Date.now() + 47 * 60 * 1000; sessionStorage.setItem(KEY, deadline); }
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
+  function tick(){
+    var diff = Math.max(0, deadline - Date.now());
+    var h = Math.floor(diff / 3600000);
+    var m = Math.floor((diff % 3600000) / 60000);
+    var s = Math.floor((diff % 60000) / 1000);
+    var str = pad(h) + ':' + pad(m) + ':' + pad(s);
+    var topEl = document.getElementById('top-timer');
+    var hEl = document.getElementById('t-h');
+    var mEl = document.getElementById('t-m');
+    var sEl = document.getElementById('t-s');
+    if(topEl) topEl.textContent = str;
+    if(hEl) hEl.textContent = pad(h);
+    if(mEl) mEl.textContent = pad(m);
+    if(sEl) sEl.textContent = pad(s);
+    if(diff > 0) setTimeout(tick, 1000);
+  }
+  tick();
+})();
+
+(function(){
+  var sticky = document.getElementById('sticky');
+  var hero = document.querySelector('.hero');
+  function onScroll(){
+    if(!hero) return;
+    var heroBottom = hero.getBoundingClientRect().bottom;
+    if(heroBottom < 0){ sticky.classList.add('visible'); }
+    else { sticky.classList.remove('visible'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+})();
+
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = btn.parentElement;
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+    if(!isOpen) item.classList.add('open');
+  });
+});
+</script>
+</body>
+</html>
